@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { products } from "../data/products";
+import { Link } from "react-router-dom";
 const Catalog = () => {
   const [search, setSearch] = useState("");
 
@@ -24,7 +25,7 @@ const Catalog = () => {
           >
             <h2 className="text-xl font-semibold">{product.name}</h2>
             <p className="text-gray-500">{product.price} THB</p>
-            <Link to={`/product/${product.id}`}>View Details ͢</Link>
+            <Link to={`/product/${product.id}`}>View Details ⟶</Link>
           </div>
         ))}
       </div>
